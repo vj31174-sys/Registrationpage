@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Registration</title>
+	<style>
+		body {
+			margin: 0;
+			min-height: 100vh;
+			display: grid;
+			place-items: center;
+			background: #ffffff;
+			color: #0f172a;
+			font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", "Helvetica Neue", Arial;
+		}
+
+		form {
+			width: min(520px, 90vw);
+			display: grid;
+			gap: 12px;
+			background: #f8fafc;
+			padding: 20px;
+			border: 1px solid #e2e8f0;
+			border-radius: 12px;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+		}
+
+		label {
+			font-weight: 600;
+		}
+
+		input, textarea {
+			padding: 10px 12px;
+			border: 1px solid #cbd5e1;
+			border-radius: 8px;
+			font-size: 16px;
+			background: #ffffff;
+			color: inherit;
+		}
+
+		button[type="submit"] {
+			margin-top: 8px;
+			padding: 10px 16px;
+			border-radius: 8px;
+			border: none;
+			background: #0f172a;
+			color: #ffffff;
+			cursor: pointer;
+			font-size: 16px;
+		}
+
+		button[type="submit"]:hover {
+			opacity: 0.95;
+		}
+	</style>
+</head>
+<body>
+	<h1>Registration</h1>
+	<form action="https://api.web3forms.com/submit" method="POST">
+		<input type="hidden" name="access_key" value="6d23a2e3-85e6-40cf-aed2-46863f70bdd9" />
+		<input type="hidden" name="subject" value="New Registration Submission" />
+		<input type="hidden" name="from_name" value="Registration Page" />
+		<input type="hidden" name="redirect" value="success.html" />
+		<input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1" autocomplete="off" />
+		<div>
+			<label for="fullName">Full Name</label><br />
+			<input type="text" id="fullName" name="fullName" placeholder="John Doe" required autocomplete="name" />
+		</div>
+
+		<div>
+			<label for="email">Email ID</label><br />
+			<input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+		</div>
+
+		<div>
+			<label for="userId">ID</label><br />
+			<input type="text" id="userId" name="userId" placeholder="e.g., 12345" required />
+		</div>
+
+		<div>
+			<label for="address">Address</label><br />
+			<textarea id="address" name="address" rows="3" placeholder="Street, City, State, ZIP" required autocomplete="street-address"></textarea>
+		</div>
+
+		<button type="submit">Submit</button>
+	</form>
+	<p><a href="index.html">Back to Home</a></p>
+</body>
+</html>
